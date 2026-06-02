@@ -1,0 +1,27 @@
+<%- include("partial/menu.ejs") %>
+
+    <div class="d-flex justify-content-center">
+        <h1>Create Your Blog!</h1>
+    </div>
+
+    <div class="d-flex justify-content-center">
+        <form action="/create" method="POST">
+            
+            <div class="col justify-content-center p-3">
+                <input type="text" id="title" name="title" placeholder="Enter title" rows="2" cols="50">  
+            </div>
+            
+            <div class="col justify-content-center p-3">
+                <textarea type="text" id="content" name="content" placeholder="Enter content" rows="10" cols="100"> </textarea>
+            </div>
+
+            <div class="col justify-content-center p-3">
+                <input type="submit" value="Submit">
+            </div>
+        </form>
+    </div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

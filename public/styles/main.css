@@ -1,0 +1,21 @@
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h1 {
+    font-size: 5rem;
+}
+
+body {
+    background-color: #D9F9DF;
+}
+
+.clickable {
+    transition: color 0.3s ease;
+}
+
+.clickable:hover {
+    color: #B5BAFF !important;
+}
+
